@@ -1,0 +1,12 @@
+
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+users.json
+transactions.json
+transactions_backup.json
+
+.idea/
+*.log

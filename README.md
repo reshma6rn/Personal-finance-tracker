@@ -107,7 +107,8 @@ There are several features I would like to explore in future versions:
 
 ## A Note About This Project
 
-This is a learning and portfolio project. It is designed for local demonstration using sample financial data, not for storing sensitive real-world financial information. The JSON files are not encrypted.
+This project was developed for learning and portfolio demonstration purposes. It uses local JSON files to store user and transaction data. These files are not encrypted, so the application is intended for use with sample data rather than sensitive personal financial information.
+
 
 ---
 
